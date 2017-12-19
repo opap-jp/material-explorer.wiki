@@ -1,5 +1,27 @@
 # 設定ファイルのフォーマット
 
+## `repositories.yaml`
+```yaml
+# 検索対象としてデータを取得するリポジトリのリスト
+repositories:
+  # id, title, protocol は必須です。
+  # protocol でリポジトリの取得方法を指定します。（現在は gitlab のみ対応。）
+  # protocol の値によって属性が追加的に必要になります。
+  -
+    # protocol: gitlab では、namespace, name が必要。
+    id: kosys-lite-ep01
+    title: "コウシス! LITE #1"
+    protocol: gitlab
+    namespace: kosys
+    name: kosys-lite-ep01
+  -
+    # protocol: git では、url が必要。（現在は対応していない。）
+    id: kosys-ep01
+    title: "こうしす! #1"
+    protocol: git
+    url: https://gitlab.com/kosys/kosys-ep01.git
+```
+
 ## `definitions.yaml`
 
 ```yaml
