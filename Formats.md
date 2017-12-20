@@ -22,13 +22,12 @@ repositories:
     url: https://gitlab.com/kosys/kosys-ep01.git
 ```
 
-## `definitions.yaml`
+## `definition.yaml`
 
 ```yaml
 tag_groups:
     -
-      category:
-        name: キャラクター
+      name: キャラクター
       # items は、 { names: ... } というオブジェクトを要素とするリストです。
       tags:
         # names には「タグのエイリアスの集合」を指定する。単一の文字列か、文字列のリストです。
@@ -36,8 +35,7 @@ tag_groups:
         - names: 少佐
         - names: 英賀保芽依
     -
-      category:
-        name: 作成者
+      category: author
       tags:
         - names: [Butameron, 豚メロン, 井二かける, Kakeru IBUTA, IBUTA Kakeru]
         # generic_replacement は、複数の古いタグを別の名前で上書きして総称するときに使います。
