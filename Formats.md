@@ -22,7 +22,7 @@ repositories:
     url: https://gitlab.com/kosys/kosys-ep01.git
 ```
 
-## `definition.yaml`
+## `manifest.yaml`
 
 ```yaml
 tag_groups:
