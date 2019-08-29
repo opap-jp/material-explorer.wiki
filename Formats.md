@@ -49,5 +49,22 @@ tag_groups:
 mode: merge
 selector: ["*.psd", "*.png"]
 tags: [祝園アカネ]
+```
 
+```yaml
+descendants:
+  mode: override
+directory:
+  tags: [動画]
+items:
+  bg_light.psd:
+    mode: override
+    tags: [背景]
+  grid.ai:
+    tags:
+  kosys-logo.ai:
+    tags: [ロゴ]
+  logo-anime.aep:
+    tags: [ロゴ]
+  OP_C01.aep:
 ```
